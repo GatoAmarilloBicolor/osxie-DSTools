@@ -4,10 +4,10 @@ add_compile_options(
 	-nostdinc
 )
 
-#add_darling_executable(dsmemberutil dsmbrutil/dsmbrutil.c)
+#add_osxie_executable(dsmemberutil dsmbrutil/dsmbrutil.c)
 
 # Disabling in favor of stub
-#install(TARGETS dsmemberutil DESTINATION libexec/darling/usr/bin)
+#install(TARGETS dsmemberutil DESTINATION libexec/osxie/usr/bin)
 
 install(FILES
 	dirt/dirt.1
@@ -18,7 +18,7 @@ install(FILES
 	dsmbrutil/dsmemberutil.1
 	dsmbrutil/memberd.1
 
-	DESTINATION libexec/darling/usr/share/man/man1
+	DESTINATION libexec/osxie/usr/share/man/man1
 )
 
 install(FILES
@@ -27,5 +27,5 @@ install(FILES
 	pwpolicy/pwpolicy.8
 	ugtools/dseditgroup.8
 
-	DESTINATION libexec/darling/usr/share/man/man8
+	DESTINATION libexec/osxie/usr/share/man/man8
 )
